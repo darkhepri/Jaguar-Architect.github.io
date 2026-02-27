@@ -1,0 +1,28 @@
+#!/bin/bash
+# BIOAI AUTOMATIC SYNC - V1.0
+
+# Archivo de salida maestro
+MASTER_FILE="MASTER_BIOAI_CATALOG.txt"
+
+echo ">>> INICIANDO ESCANEO DE RESULTADOS DE GPU..."
+
+# Función para extraer el valor de afinidad y enviarlo al catálogo
+sync_data() {
+    # Simula la captura del último reporte generado
+    ULTIMO_REPORTE=$(ls -t REPORTE_ANALISIS_*.txt | head -1)
+    
+    if [ -f "$ULTIMO_REPORTE" ]; then
+        VALOR_G=$(grep "Energía de afinidad" "$ULTIMO_REPORTE" | awk '{print $4}')
+        FECHA=$(date '+%Y-%m-%d %H:%M')
+        
+        echo "[$FECHA] NUEV ACTIVO DETECTADO: $VALOR_G kcal/mol" >> $MASTER_FILE
+        echo "ESTADO: Registrado y Calificado para Venta." >> $MASTER_FILE
+        echo "-------------------------------------------" >> $MASTER_FILE
+        
+        echo ">>> CATALOGO ACTUALIZADO EXITOSAMENTE."
+    else
+        echo ">>> ESPERANDO NUEVOS DATOS DE LA 1070 TI..."
+    fi
+}
+
+sync_data

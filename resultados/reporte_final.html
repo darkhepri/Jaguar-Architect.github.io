@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte: final</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 1000px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; }
+        .header h1 { margin: 0; }
+        .resultado { background: white; padding: 15px; margin: 10px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .excelente { border-left: 5px solid #4caf50; }
+        .buena { border-left: 5px solid #ff9800; }
+        .regular { border-left: 5px solid #f44336; }
+        .afinidad { font-size: 24px; font-weight: bold; color: #667eea; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #667eea; color: white; }
+        tr:hover { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🧬 Reporte de Virtual Screening</h1>
+        <p><strong>Proyecto:</strong> final</p>
+        <p><strong>Proteína:</strong> 6LU7</p>
+        <p><strong>Fecha:</strong> 2026-02-26 22:53</p>
+    </div>
+    
+    <h2>🏆 Top Moléculas Encontradas</h2>
+    <table>
+        <tr>
+            <th>Rank</th>
+            <th>Nombre</th>
+            <th>Afinidad (kcal/mol)</th>
+            <th>Calidad</th>
+            <th>ID</th>
+        </tr>
+
+        <tr class="excelente">
+            <td>#1</td>
+            <td>PRAZOSIN</td>
+            <td class="afinidad">-9.5</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL2</td>
+        </tr>
+        <tr class="excelente">
+            <td>#2</td>
+            <td>TROVAFLOXACIN</td>
+            <td class="afinidad">-9.33</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL428</td>
+        </tr>
+        <tr class="excelente">
+            <td>#3</td>
+            <td>CLOMIPRAMINE</td>
+            <td class="afinidad">-9.18</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL415</td>
+        </tr>
+        <tr class="excelente">
+            <td>#4</td>
+            <td>MECAMYLAMINE</td>
+            <td class="afinidad">-9.15</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL267936</td>
+        </tr>
+        <tr class="excelente">
+            <td>#5</td>
+            <td>METHAZOLAMIDE</td>
+            <td class="afinidad">-9.13</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL19</td>
+        </tr>
+        <tr class="excelente">
+            <td>#6</td>
+            <td>TAZOBACTAM</td>
+            <td class="afinidad">-9.11</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL404</td>
+        </tr>
+        <tr class="excelente">
+            <td>#7</td>
+            <td>CARBACHOL</td>
+            <td class="afinidad">-9.09</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL14</td>
+        </tr>
+        <tr class="excelente">
+            <td>#8</td>
+            <td>MAFENIDE</td>
+            <td class="afinidad">-9.06</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL419</td>
+        </tr>
+        <tr class="excelente">
+            <td>#9</td>
+            <td>TRIMETHOPRIM</td>
+            <td class="afinidad">-9.04</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL22</td>
+        </tr>
+        <tr class="excelente">
+            <td>#10</td>
+            <td>COUMARIN</td>
+            <td class="afinidad">-9.01</td>
+            <td>EXCELENTE</td>
+            <td>CHEMBL6466</td>
+        </tr>
+    </table>
+    
+    <div style="margin-top: 30px; padding: 20px; background: #e3f2fd; border-radius: 8px;">
+        <h3>📊 Interpretación de Resultados</h3>
+        <ul>
+            <li><strong>🔥 Excelente (&lt; -8.0):</strong> Muy alta probabilidad de unión fuerte</li>
+            <li><strong>✨ Buena (-8.0 a -7.0):</strong> Buena unión, candidato prometedor</li>
+            <li><strong>📊 Regular (&gt; -7.0):</strong> Unión débil, probablemente inactivo</li>
+        </ul>
+        <p><em>Nota: Valores más negativos = mejor unión</em></p>
+    </div>
+    
+    <div style="text-align: center; margin-top: 30px; color: #666;">
+        <p>Generado por BioAI Empresa Viva</p>
+    </div>
+</body>
+</html>
